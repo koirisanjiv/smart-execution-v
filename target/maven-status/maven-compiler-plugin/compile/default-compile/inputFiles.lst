@@ -1,2 +1,2 @@
-/home/uffizio/eclipse-workspace/smart-contract/src/main/java/com/qaverse/smart/contracts/assertion/AssertionListener.java
-/home/uffizio/eclipse-workspace/smart-contract/src/main/java/com/qaverse/smart/contracts/assertion/AssertionStrategy.java
+/home/uffizio/eclipse-workspace/smart-execution/src/main/java/com/qaverse/smart/execution/hooks/ConfigInitializer.java
+/home/uffizio/eclipse-workspace/smart-execution/src/main/java/com/qaverse/smart/execution/hooks/RetryHook.java

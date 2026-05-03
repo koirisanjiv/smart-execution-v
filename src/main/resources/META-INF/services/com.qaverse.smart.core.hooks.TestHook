@@ -1,0 +1,6 @@
+com.qaverse.smart.execution.hooks.ConfigInitializer
+com.qaverse.smart.core.driver.hooks.DriverHook
+com.qaverse.smart.navigation.hooks.NavigationHook
+com.qaverse.smart.reporting.util.hooks.ReportingHook
+com.qaverse.smart.assertion.hooks.AssertionHook
+com.qaverse.smart.execution.hooks.RetryHook

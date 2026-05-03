@@ -1,2 +1,2 @@
-com/qaverse/smart/contracts/assertion/AssertionStrategy.class
-com/qaverse/smart/contracts/assertion/AssertionListener.class
+com/qaverse/smart/execution/hooks/RetryHook.class
+com/qaverse/smart/execution/hooks/ConfigInitializer.class
